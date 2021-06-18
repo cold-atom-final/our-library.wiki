@@ -1,3 +1,13 @@
 # 冷原子期末作业：
 
 ![作业要求](https://github.com/cold-atom-final/our-library/blob/main/pics/homework%20description.png)
+
+## 主题列表与相关文献
+### (可能有用的)综述单列于此
+* Gross, C., & Bloch, I. (2017). Quantum simulations with ultracold atoms in optical lattices. Science, 357(6355), 995-1001. doi:10.1126/science.aal3837
+### 对Fermi Hubbard model 的量子模拟
+#### 冷原子
+* Azurenko, A. M., Chiu, C. S., Ji, G., Parsons, M. F., Kanasz-Nagy, M., Schmidt, R., . . . Greiner, M. (2017). A cold-atom Fermi-Hubbard antiferromagnet. Nature, 545(7655), 462-+. doi:10.1038/nature22362
+* Gall, M., Wurz, N., Samland, J., Chan, C. F., & Koehl, M. (2021). Competing magnetic orders in a bilayer Hubbard model with ultracold atoms. Nature, 589(7840), 40-+. doi:10.1038/s41586-020-03058-x
+* Hart, R. A., Duarte, P. M., Yang, T.-L., Liu, X., Paiva, T., Khatami, E., . . . Hulet, R. G. (2015). Observation of antiferromagnetic correlations in the Hubbard model with ultracold atoms. Nature, 519(7542), 211-+. doi:10.1038/nature14223
+* Mitra, D., Brown, P. T., Guardado-Sanchez, E., Kondov, S. S., Devakul, T., Huse, D. A., . . . Bakr, W. S. (2018). Quantum gas microscopy of an attractive Fermi-Hubbard system. Nature Physics, 14(2), 173-+. doi:10.1038/nphys4297
