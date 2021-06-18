@@ -4,5 +4,5 @@ Welcome to the our-library wiki!
 
 你看这张图片
 
-[啦啦啦啦](https://github.com/cold-atom-final/our-library/blob/main/id%3D38302007.jpg)
+![啦啦啦啦](https://github.com/cold-atom-final/our-library/blob/main/id%3D38302007.jpg)
 
