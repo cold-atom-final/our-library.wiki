@@ -3,9 +3,14 @@
 ![作业要求](https://github.com/cold-atom-final/our-library/blob/main/pics/homework%20description.png)
 
 ## 主题列表与相关文献
+
+使用APA 6th格式
+
 ### (可能有用的)综述单列于此
-* Gross, C., & Bloch, I. (2017). Quantum simulations with ultracold atoms in optical lattices. Science, 357(6355), 995-1001. doi:10.1126/science.aal3837
-### 对Fermi Hubbard model 的量子模拟
+* (GYC is reading)Gross, C., & Bloch, I. (2017). Quantum simulations with ultracold atoms in optical lattices. Science, 357(6355), 995-1001. doi:10.1126/science.aal3837
+
+    > * 冷原子的优势：Not only can the geometry,dimensionality, disorder, and depth of the lattice be controlled, lattices can also be engineered that carry effective magnetic fields (13)
+### 对Fermi Hubbard model 的研究（理论+实验）
 #### 冷原子
 * Azurenko, A. M., Chiu, C. S., Ji, G., Parsons, M. F., Kanasz-Nagy, M., Schmidt, R., . . . Greiner, M. (2017). A cold-atom Fermi-Hubbard antiferromagnet. Nature, 545(7655), 462-+. doi:10.1038/nature22362
 * Gall, M., Wurz, N., Samland, J., Chan, C. F., & Koehl, M. (2021). Competing magnetic orders in a bilayer Hubbard model with ultracold atoms. Nature, 589(7840), 40-+. doi:10.1038/s41586-020-03058-x
@@ -15,3 +20,4 @@
 * Dehollain, J. P., Mukhopadhyay, U., Michal, V. P., Wang, Y., Wunsch, B., Reichl, C., . . . Vandersypen, L. M. K. (2020). Nagaoka ferromagnetism observed in a quantum dot plaquette. Nature, 579(7800), 528-533. doi:10.1038/s41586-020-2051-0
 * Hensgens, T., Fujita, T., Janssen, L., Li, X., Van Diepen, C. J., Reichl, C., . . . Vandersypen, L. M. K. (2017). Quantum simulation of a Fermi-Hubbard model using a semiconductor quantum dot array. Nature, 548(7665), 70-+. doi:10.1038/nature23022
 * Covey, J. P., Moses, S. A., Gaerttner, M., Safavi-Naini, A., Miecnikowski, M. T., Fu, Z., . . . Ye, J. (2016). Doublon dynamics and polar molecule production in an optical lattice. Nature Communications, 7. doi:10.1038/ncomms11279
+#### 量子蒙卡
