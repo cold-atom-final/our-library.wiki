@@ -2,6 +2,9 @@
 
 ![作业要求](https://github.com/cold-atom-final/our-library/blob/main/pics/homework%20description.png)
 
+## 自定义缩略符号
+* FHM = fermi hubbard model
+
 ## 主题列表与相关文献
 
 使用APA 6th格式
@@ -9,8 +12,17 @@
 ### (可能有用的)综述单列于此
 * (GYC is reading)Gross, C., & Bloch, I. (2017). Quantum simulations with ultracold atoms in optical lattices. Science, 357(6355), 995-1001. doi:10.1126/science.aal3837
 
-    > * 冷原子的优势：Not only can the geometry,dimensionality, disorder, and depth of the lattice be controlled, lattices can also be engineered that carry effective magnetic fields (13)
-### 对Fermi Hubbard model 的研究（理论+实验）
+    > * 冷原子的优势：
+    >     1. 可控 Not only can the geometry, dimensionality, disorder, and depth of the lattice be controlled, lattices can also be engineered that carry effective magnetic fields (13)
+    >     2. 单原子分辨率成像 Fundamentally new observation tools based on quantum gas microscopes allow observation and control of quantum matter at the level of individual atoms. 也可以实现单原子操控 Soon after the single-atom–resolved detection, precise manipulation techniques were added to the microscope toolbox, allowing for local control
+of individual atoms.
+    >     3. 闭系，但似乎对Fermi Hubbard model(FHM)的研究意义不大 ultracold atoms can be highly isolated from the environment, allowing the exploration of fundamental phenomena in statistical physics.
+    > * bose Hubbard model的重要实验现象+模拟对象
+    >     1. 有超流与莫特绝缘体两相
+    >     2. Higgs mode
+    >     3. 模拟磁现象：ising, heisenberg
+    >     4. spin transport use 87Rb
+### 对FHM的研究（理论+实验）
 #### 冷原子
 * Azurenko, A. M., Chiu, C. S., Ji, G., Parsons, M. F., Kanasz-Nagy, M., Schmidt, R., . . . Greiner, M. (2017). A cold-atom Fermi-Hubbard antiferromagnet. Nature, 545(7655), 462-+. doi:10.1038/nature22362
 * Gall, M., Wurz, N., Samland, J., Chan, C. F., & Koehl, M. (2021). Competing magnetic orders in a bilayer Hubbard model with ultracold atoms. Nature, 589(7840), 40-+. doi:10.1038/s41586-020-03058-x
