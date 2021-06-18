@@ -24,22 +24,22 @@ of individual atoms.
     >     4. spin transport use 87Rb
     > * Fermions in optical lattices
     >     1. One of the most active problems in optical lattice-based quantum simulation is the realization of the fermionic Hubbard model (73).
-    >     2. observation of mott-insulationg phase in 2008 (75,76)
-    >     3. rich phase diagram, charge and magnetic phenomena at various temperatures.
-    >     4. high resolution microscopy supports in situ observation of fermion gas.
+    >     2. observation of mott-insulating phase in 2008 (75,76)
+    >     3. rich phase diagram.
+    >     4. high-resolution microscopy supports in situ observation of fermion gas.
     >     5. entropy redistribution technique(90).
-    > *余下两章讲topological system和dipolar interaction，似乎与我们的主体没有太大关联(但是读完了)
+    > * 余下两章讲topological system和dipolar interaction，似乎与我们的主体没有太大关联(但是读完了)
 ***
 ### FHM的意义
 * 与高温超导联系紧密
-    > the strong connection to high-temperature superconductors (6–8), where the Hubbard model is routinely used to model the effective electronic degrees of freedom.(*from Gross, C., & Bloch, I. (2017). Quantum simulations with ultracold atoms in optical lattices. Science, 357(6355), 995-1001. doi:10.1126/science.aal3837*)
+    > the strong connection to high-temperature superconductors (6–8), where the Hubbard model is routinely used to model the effective electronic degrees of freedom. (*from Gross, C., & Bloch, I. (2017). Quantum simulations with ultracold atoms in optical lattices. Science, 357(6355), 995-1001. doi:10.1126/science.aal3837*)
 ### 对FHM的研究（理论+实验）
 #### 冷原子
 ##### 冷原子研究的优势与瓶颈
 * 可控性高，不止能控制势场、相互作用等，还能控制单个原子的行为
     > SEE *from Gross, C., & Bloch, I. (2017). Quantum simulations with ultracold atoms in optical lattices. Science, 357(6355), 995-1001. doi:10.1126/science.aal3837*
 * 所需的算力小
-    > experiments nowstand at a point where they are about to outperform even the most sophisticated quantumMonte Carlo algorithms on classical computers.(*from Gross, C., & Bloch, I. (2017). Quantum simulations with ultracold atoms in optical lattices. Science, 357(6355), 995-1001. doi:10.1126/science.aal3837*)
+    > experiments now stand at a point where they are about to outperform even the most sophisticated quantum Monte Carlo algorithms on classical computers. (*from Gross, C., & Bloch, I. (2017). Quantum simulations with ultracold atoms in optical lattices. Science, 357(6355), 995-1001. doi:10.1126/science.aal3837*)
 ##### 冷原子研究相关的文献
 * Azurenko, A. M., Chiu, C. S., Ji, G., Parsons, M. F., Kanasz-Nagy, M., Schmidt, R., . . . Greiner, M. (2017). A cold-atom Fermi-Hubbard antiferromagnet. Nature, 545(7655), 462-+. doi:10.1038/nature22362
 * Gall, M., Wurz, N., Samland, J., Chan, C. F., & Koehl, M. (2021). Competing magnetic orders in a bilayer Hubbard model with ultracold atoms. Nature, 589(7840), 40-+. doi:10.1038/s41586-020-03058-x
