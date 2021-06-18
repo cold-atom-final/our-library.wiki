@@ -11,3 +11,7 @@
 * Gall, M., Wurz, N., Samland, J., Chan, C. F., & Koehl, M. (2021). Competing magnetic orders in a bilayer Hubbard model with ultracold atoms. Nature, 589(7840), 40-+. doi:10.1038/s41586-020-03058-x
 * Hart, R. A., Duarte, P. M., Yang, T.-L., Liu, X., Paiva, T., Khatami, E., . . . Hulet, R. G. (2015). Observation of antiferromagnetic correlations in the Hubbard model with ultracold atoms. Nature, 519(7542), 211-+. doi:10.1038/nature14223
 * Mitra, D., Brown, P. T., Guardado-Sanchez, E., Kondov, S. S., Devakul, T., Huse, D. A., . . . Bakr, W. S. (2018). Quantum gas microscopy of an attractive Fermi-Hubbard system. Nature Physics, 14(2), 173-+. doi:10.1038/nphys4297
+#### 量子点
+* Dehollain, J. P., Mukhopadhyay, U., Michal, V. P., Wang, Y., Wunsch, B., Reichl, C., . . . Vandersypen, L. M. K. (2020). Nagaoka ferromagnetism observed in a quantum dot plaquette. Nature, 579(7800), 528-533. doi:10.1038/s41586-020-2051-0
+* Hensgens, T., Fujita, T., Janssen, L., Li, X., Van Diepen, C. J., Reichl, C., . . . Vandersypen, L. M. K. (2017). Quantum simulation of a Fermi-Hubbard model using a semiconductor quantum dot array. Nature, 548(7665), 70-+. doi:10.1038/nature23022
+* Covey, J. P., Moses, S. A., Gaerttner, M., Safavi-Naini, A., Miecnikowski, M. T., Fu, Z., . . . Ye, J. (2016). Doublon dynamics and polar molecule production in an optical lattice. Nature Communications, 7. doi:10.1038/ncomms11279
