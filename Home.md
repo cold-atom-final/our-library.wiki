@@ -10,10 +10,10 @@
 使用APA 6th格式
 
 ### (可能有用的)综述单列于此
-* (GYC is reading)Gross, C., & Bloch, I. (2017). Quantum simulations with ultracold atoms in optical lattices. Science, 357(6355), 995-1001. doi:10.1126/science.aal3837
+* (GYC have read)Gross, C., & Bloch, I. (2017). Quantum simulations with ultracold atoms in optical lattices. Science, 357(6355), 995-1001. doi:10.1126/science.aal3837
 
     > * 冷原子的优势：
-    >     1. 可控 Not only can the geometry, dimensionality, disorder, and depth of the lattice be controlled, lattices can also be engineered that carry effective magnetic fields (13)
+    >     1. 可控 Not only can the geometry, dimensionality, disorder, and depth of the lattice be controlled, lattices can also be engineered that carry effective magnetic fields (13)以及both the interactions and the doping can be continuously tuned （for fermions）
     >     2. 单原子分辨率成像 Fundamentally new observation tools based on quantum gas microscopes allow observation and control of quantum matter at the level of individual atoms. 也可以实现单原子操控 Soon after the single-atom–resolved detection, precise manipulation techniques were added to the microscope toolbox, allowing for local control
 of individual atoms.
     >     3. 闭系，但似乎对Fermi Hubbard model(FHM)的研究意义不大 ultracold atoms can be highly isolated from the environment, allowing the exploration of fundamental phenomena in statistical physics.
@@ -22,8 +22,25 @@ of individual atoms.
     >     2. Higgs mode
     >     3. 模拟磁现象：ising, heisenberg
     >     4. spin transport use 87Rb
+    > * Fermions in optical lattices
+    >     1. One of the most active problems in optical lattice-based quantum simulation is the realization of the fermionic Hubbard model (73).
+    >     2. observation of mott-insulationg phase in 2008 (75,76)
+    >     3. rich phase diagram, charge and magnetic phenomena at various temperatures.
+    >     4. high resolution microscopy supports in situ observation of fermion gas.
+    >     5. entropy redistribution technique(90).
+    > *余下两章讲topological system和dipolar interaction，似乎与我们的主体没有太大关联(但是读完了)
+***
+### FHM的意义
+* 与高温超导联系紧密
+    > the strong connection to high-temperature superconductors (6–8), where the Hubbard model is routinely used to model the effective electronic degrees of freedom.(*from Gross, C., & Bloch, I. (2017). Quantum simulations with ultracold atoms in optical lattices. Science, 357(6355), 995-1001. doi:10.1126/science.aal3837*)
 ### 对FHM的研究（理论+实验）
 #### 冷原子
+##### 冷原子研究的优势与瓶颈
+* 可控性高，不止能控制势场、相互作用等，还能控制单个原子的行为
+    > SEE *from Gross, C., & Bloch, I. (2017). Quantum simulations with ultracold atoms in optical lattices. Science, 357(6355), 995-1001. doi:10.1126/science.aal3837*
+* 所需的算力小
+    > experiments nowstand at a point where they are about to outperform even the most sophisticated quantumMonte Carlo algorithms on classical computers.(*from Gross, C., & Bloch, I. (2017). Quantum simulations with ultracold atoms in optical lattices. Science, 357(6355), 995-1001. doi:10.1126/science.aal3837*)
+##### 冷原子研究相关的文献
 * Azurenko, A. M., Chiu, C. S., Ji, G., Parsons, M. F., Kanasz-Nagy, M., Schmidt, R., . . . Greiner, M. (2017). A cold-atom Fermi-Hubbard antiferromagnet. Nature, 545(7655), 462-+. doi:10.1038/nature22362
 * Gall, M., Wurz, N., Samland, J., Chan, C. F., & Koehl, M. (2021). Competing magnetic orders in a bilayer Hubbard model with ultracold atoms. Nature, 589(7840), 40-+. doi:10.1038/s41586-020-03058-x
 * Hart, R. A., Duarte, P. M., Yang, T.-L., Liu, X., Paiva, T., Khatami, E., . . . Hulet, R. G. (2015). Observation of antiferromagnetic correlations in the Hubbard model with ultracold atoms. Nature, 519(7542), 211-+. doi:10.1038/nature14223
