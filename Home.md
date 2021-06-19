@@ -2,6 +2,11 @@
 
 ![作业要求](https://github.com/cold-atom-final/our-library/blob/main/pics/homework%20description.png)
 
+## 备注
+* 应当了解FHM的相图，再查询各方法对各相及相变的研究
+* 还应当了解冷原子实现各种功能的技术，如光晶格、温度测量、自旋探测等
+* 好像不同维数的FHM行为还不一样
+
 ## 自定义缩略符号
 * FHM = fermi hubbard model
 
@@ -46,6 +51,8 @@ of individual atoms.
 * Azurenko, A. M., Chiu, C. S., Ji, G., Parsons, M. F., Kanasz-Nagy, M., Schmidt, R., . . . Greiner, M. (2017). A cold-atom Fermi-Hubbard antiferromagnet. Nature, 545(7655), 462-+. doi:10.1038/nature22362
 * Gall, M., Wurz, N., Samland, J., Chan, C. F., & Koehl, M. (2021). Competing magnetic orders in a bilayer Hubbard model with ultracold atoms. Nature, 589(7840), 40-+. doi:10.1038/s41586-020-03058-x
 * (GYC is reading)Hart, R. A., Duarte, P. M., Yang, T.-L., Liu, X., Paiva, T., Khatami, E., . . . Hulet, R. G. (2015). Observation of antiferromagnetic correlations in the Hubbard model with ultracold atoms. Nature, 519(7542), 211-+. doi:10.1038/nature14223
+    > *实现了对三维FHM(6Li)的反铁磁相的观察。创新性地使用布拉格反射，测量不同角度的散射振幅并与理论(量子蒙卡)对比，得到了体系的温度，实现了对新温区中温度的测量。这种温度测量法可以被应用于如二维FHM等多种场合。*但是显然这种方法是破坏性温度测量，只能给出一个经验的温度。从图4也可以看出，测量不确定度很大*
+![Hulet, R. G. (2015)](https://github.com/cold-atom-final/our-library/blob/main/pics/Hart%2C%20R.%20A.%2C%20Duarte%2C%20P.%20M.%2C%20Yang%2C%20T.-L.%2C%20Liu%2C%20X.%2C%20Paiva%2C%20T.%2C%20Khatami%2C%20E.%2C%20.%20.%20.%20Hulet%2C%20R.%20G.%20(2015).%20Observation%20of%20antiferromagnetic%20correlations%20in%20the%20Hubbard%20model%20with%20ultracold%20atoms.%20Nature%2C%20519(7542)%2C%20211-%2B.%20doi10..png)
 * Mitra, D., Brown, P. T., Guardado-Sanchez, E., Kondov, S. S., Devakul, T., Huse, D. A., . . . Bakr, W. S. (2018). Quantum gas microscopy of an attractive Fermi-Hubbard system. Nature Physics, 14(2), 173-+. doi:10.1038/nphys4297
 #### 量子点
 * Dehollain, J. P., Mukhopadhyay, U., Michal, V. P., Wang, Y., Wunsch, B., Reichl, C., . . . Vandersypen, L. M. K. (2020). Nagaoka ferromagnetism observed in a quantum dot plaquette. Nature, 579(7800), 528-533. doi:10.1038/s41586-020-2051-0
