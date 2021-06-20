@@ -34,6 +34,8 @@ of individual atoms.
     >     4. high-resolution microscopy supports in situ observation of fermion gas.
     >     5. entropy redistribution technique(90).
     > * 余下两章讲topological system和dipolar interaction，似乎与我们的主体没有太大关联(但是读完了)
+* (GYC is reading)Esslinger, T. (2010). Fermi-Hubbard physics with atoms in an optical lattice. Annu. Rev. Condens. Matter Phys., 1(1), 129-152. 
+
 ***
 ### FHM的意义
 * 与高温超导联系紧密
