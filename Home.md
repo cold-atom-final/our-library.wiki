@@ -43,12 +43,6 @@ of individual atoms.
 * 可以反映铜氧超导的性质
     > The Hubbardmodel—a simplified representation of fermions moving on a periodic lattice—is thought to describe the essential details of copper oxide superconductivity. (*from Hart, R. A., Duarte, P. M., Yang, T.-L., Liu, X., Paiva, T., Khatami, E., . . . Hulet, R. G. (2015). Observation of antiferromagnetic correlations in the Hubbard model with ultracold atoms. Nature, 519(7542), 211-+. doi:10.1038/nature14223*)
 ### 对FHM的研究（理论+实验）
-#### 冷原子
-##### 冷原子研究的优势与瓶颈
-* 可控性高，不止能控制势场、相互作用等，还能控制单个原子的行为
-    > SEE *Gross, C., & Bloch, I. (2017). Quantum simulations with ultracold atoms in optical lattices. Science, 357(6355), 995-1001. doi:10.1126/science.aal3837*
-* 所需的算力小
-    > experiments now stand at a point where they are about to outperform even the most sophisticated quantum Monte Carlo algorithms on classical computers. (*from Gross, C., & Bloch, I. (2017). Quantum simulations with ultracold atoms in optical lattices. Science, 357(6355), 995-1001. doi:10.1126/science.aal3837*)
 ##### 冷原子研究相关的文献
 * Azurenko, A. M., Chiu, C. S., Ji, G., Parsons, M. F., Kanasz-Nagy, M., Schmidt, R., . . . Greiner, M. (2017). A cold-atom Fermi-Hubbard antiferromagnet. Nature, 545(7655), 462-+. doi:10.1038/nature22362
 * Gall, M., Wurz, N., Samland, J., Chan, C. F., & Koehl, M. (2021). Competing magnetic orders in a bilayer Hubbard model with ultracold atoms. Nature, 589(7840), 40-+. doi:10.1038/s41586-020-03058-x
