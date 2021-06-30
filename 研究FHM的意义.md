@@ -4,8 +4,17 @@
 * 可以反映铜氧超导的性质
     > The Hubbardmodel—a simplified representation of fermions moving on a periodic lattice—is thought to describe the essential details of copper oxide superconductivity. (*from Hart, R. A., Duarte, P. M., Yang, T.-L., Liu, X., Paiva, T., Khatami, E., . . . Hulet, R. G. (2015). Observation of antiferromagnetic correlations in the Hubbard model with ultracold atoms. Nature, 519(7542), 211-+. doi:10.1038/nature14223*)
 # FHM的特点
+## 注意事项
 目前所知，FHM的参数非常多。除了晶格形状、晶格维数外，还有温度，填充因子(化学势)，自旋，哈密顿量里的两个参数，非常复杂。下面是摘自Esslinger, T. (2010). Fermi-Hubbard physics with atoms in an optical lattice. Annu. Rev. Condens. Matter Phys., 1(1), 129-152.的一张相图。
 ![phase diagram of 3D half-filling simple cubic fermi Hubbard model](https://github.com/cold-atom-final/our-library/blob/main/pics/phase%20diagram%20of%203D%20half%20filling%20simple%20cubic%20fermi%20habbard%20model.png)
+## 什么是FHM
+* Hubbard model的来源：注意 *Dutta, O., Gajda, M., Hauke, P., Lewenstein, M., Lühmann, D.-S., Malomed, B. A., . . . Zakrzewski, J. (2015). Non-standard Hubbard models in optical lattices: a review. Reports on Progress in Physics, 78(6), 066001.*的2.3节的推导
+
+下面的文献也可能有帮助：
+* Bloch, I., Dalibard, J., & Zwerger, W. (2008). Many-body physics with ultracold gases. Reviews of modern physics, 80(3), 885.
+* Giorgini, S., Pitaevskii, L. P., & Stringari, S. (2008). Theory of ultracold atomic Fermi gases. Reviews of Modern Physics, 80(4), 1215.
+* Lee, P. A. (2007). From high temperature superconductivity to quantum spin liquid: progress in strong correlation physics. Reports on Progress in Physics, 71(1), 012501.
+* Radzihovsky, L., & Sheehy, D. E. (2010). Imbalanced feshbach-resonant fermi gases. Reports on Progress in Physics, 73(7), 076501.
 ***
 * Dutta, O., Gajda, M., Hauke, P., Lewenstein, M., Lühmann, D.-S., Malomed, B. A., . . . Zakrzewski, J. (2015). Non-standard Hubbard models in optical lattices: a review. Reports on Progress in Physics, 78(6), 066001.
 * Hubbard, J. (1978). Generalized Wigner lattices in one dimension and some applications to tetracyanoquinodimethane (TCNQ) salts. Physical Review B, 17(2), 494.
