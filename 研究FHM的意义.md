@@ -8,3 +8,4 @@
 ![phase diagram of 3D half-filling simple cubic fermi Hubbard model](https://github.com/cold-atom-final/our-library/blob/main/pics/phase%20diagram%20of%203D%20half%20filling%20simple%20cubic%20fermi%20habbard%20model.png)
 ***
 * Dutta, O., Gajda, M., Hauke, P., Lewenstein, M., Lühmann, D.-S., Malomed, B. A., . . . Zakrzewski, J. (2015). Non-standard Hubbard models in optical lattices: a review. Reports on Progress in Physics, 78(6), 066001.
+* Hubbard, J. (1978). Generalized Wigner lattices in one dimension and some applications to tetracyanoquinodimethane (TCNQ) salts. Physical Review B, 17(2), 494.
