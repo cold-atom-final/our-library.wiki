@@ -7,6 +7,13 @@
 ## 注意事项
 目前所知，FHM的参数非常多。除了晶格形状、晶格维数外，还有温度，填充因子(化学势)，自旋，哈密顿量里的两个参数，非常复杂。下面是摘自Esslinger, T. (2010). Fermi-Hubbard physics with atoms in an optical lattice. Annu. Rev. Condens. Matter Phys., 1(1), 129-152.的一张相图。
 ![phase diagram of 3D half-filling simple cubic fermi Hubbard model](https://github.com/cold-atom-final/our-library/blob/main/pics/phase%20diagram%20of%203D%20half%20filling%20simple%20cubic%20fermi%20habbard%20model.png)
+## FHM的历史
+### 1963年附近的文章
+首先提出了FMH
+* Gutzwiller, M. C. Phys. Rev. Lett. 10, 159–162 (1963).
+* Kanamori, J. Prog. Theor. Phys. 30, 275–289 (1963).
+* Hubbard, J. Proc. R. Soc. A 276, 237–257 (1963).
+* Hubbard, J. Proc. R. Soc. A 281, 401–419 (1964).
 ## 什么是FHM
 * Hubbard model的来源：注意*Dutta, O., Gajda, M., Hauke, P., Lewenstein, M., Lühmann, D.-S., Malomed, B. A., . . . Zakrzewski, J. (2015). Non-standard Hubbard models in optical lattices: a review. Reports on Progress in Physics, 78(6), 066001.* 的2.3节的推导
 
