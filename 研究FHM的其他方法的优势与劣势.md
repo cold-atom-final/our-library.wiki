@@ -3,3 +3,5 @@
 ## 量子点
 
 ## 量子蒙卡
+*  P.B.Chakraborty, P.J.H.Denteneer,R.Scalettar, Phys.Rev.,B75,125117
+(2007).
