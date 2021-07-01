@@ -14,6 +14,15 @@
 * Kanamori, J. Prog. Theor. Phys. 30, 275–289 (1963).
 * Hubbard, J. Proc. R. Soc. A 276, 237–257 (1963).
 * Hubbard, J. Proc. R. Soc. A 281, 401–419 (1964).
+### 其他重要时间节点
+* 高温超导的发现~1986，发现FMH与高温超导有一定关联
+* 冷原子光晶格的发明~2000，使得冷原子体系成为研究HM的一个较为理想的平台
+* Greiner, M., Mandel, O., Esslinger, T., Hänsch, T. W. & Bloch, I.
+Nature 415, 39–44 (2002).
+* Jördens, R., Strohmaier, N., Günter, K., Moritz, H. & Esslinger, T.
+Nature 455, 204–207 (2008).
+### FHM50周年纪念
+* The Hubbard model at half a century. (2013). Nature Physics, 9(9), 523-523. doi:10.1038/nphys2759
 ## 什么是FHM
 * Hubbard model的来源：注意*Dutta, O., Gajda, M., Hauke, P., Lewenstein, M., Lühmann, D.-S., Malomed, B. A., . . . Zakrzewski, J. (2015). Non-standard Hubbard models in optical lattices: a review. Reports on Progress in Physics, 78(6), 066001.* 的2.3节的推导
 
